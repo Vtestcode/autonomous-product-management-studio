@@ -1,0 +1,12 @@
+Customer interview notes and support summaries:
+
+1. Several users said onboarding feels too long. They are asked too many setup questions before seeing any value.
+2. New admins are confused about how to invite teammates. The invite flow is buried in settings.
+3. Mobile users complained that comment notifications arrive late, so they miss team discussions.
+4. One customer said dashboards look powerful but take too long to configure for a first report.
+5. Support tickets mention duplicate notifications and too many alert emails.
+6. A trial user churned because they could not import data from CSV without cleaning column names manually.
+7. Power users want saved filters and reusable report templates.
+8. Some enterprise prospects asked for audit logs and role-based access controls.
+9. Multiple SMB users requested a guest checkout or lighter-weight signup experience for collaborators.
+10. Several users said search results are inconsistent when looking up older items.

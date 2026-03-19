@@ -1,0 +1,9 @@
+source,segment,feedback,priority
+support_ticket,SMB,"CSV import failed because headers did not match expected fields. Customer gave up after two attempts.",high
+interview,Mid-market,"It takes too many clicks to create a weekly report. Templates would save us time.",medium
+nps_comment,SMB,"Notifications are noisy. I get email, in-app, and sometimes duplicate reminders.",high
+sales_call,Enterprise,"We need audit logs and clearer permissions before rollout.",high
+usability_test,Trial,"I wasn't sure what to do after signup. The product asked too many questions before showing anything useful.",high
+community_post,Power user,"Please let us save filters and pin commonly used dashboards.",medium
+support_ticket,Mobile,"Push notifications arrive after the conversation has already moved on.",medium
+interview,SMB,"I want to invite contractors without forcing full account creation immediately.",medium

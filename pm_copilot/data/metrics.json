@@ -1,0 +1,17 @@
+{
+  "week_start": "2026-03-09",
+  "week_end": "2026-03-15",
+  "active_users": 12480,
+  "trial_to_paid_conversion_rate": 0.042,
+  "onboarding_completion_rate": 0.58,
+  "csv_import_success_rate": 0.71,
+  "mobile_notification_delivery_within_1_minute": 0.63,
+  "weekly_report_creation_count": 1830,
+  "support_ticket_volume": 427,
+  "top_support_categories": [
+    "onboarding confusion",
+    "csv import issues",
+    "notification noise",
+    "permissions and access"
+  ]
+}
